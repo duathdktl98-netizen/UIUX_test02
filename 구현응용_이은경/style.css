@@ -1,6 +1,7 @@
 .top-bar {
     background-color: #d8eafa;
     display: flex; justify-content: space-between;
+    /* align-items: center; */
     padding: 20px 50px;
     position: relative;
 } 
@@ -77,10 +78,28 @@
     font-size: 50px;
     font-weight: 700;
     transition: 0.3s;
+    position: relative;
 }
+/* li태그 전체가 아닌 a태그에 hover 적용 */
+/* menu02-item:hover > a*/
 .menu02-item:hover {
     color: blue;
     text-decoration: underline;
+}
+.mn03-nav {
+    border: 1px solid red;
+    position: absolute;
+    display: none;
+    justify-content: space-between;
+    left: 0; right: 0; top: calc(100%+20px);
+}
+.menu02-item:hover > .mn03-nav {
+    display: flex;
+}
+.mn03-item > a {
+    font-size: 24px;
+    font-weight: 700;
+    color: #565656;
 }
 .user-box {
     display: flex; gap: 16px;
@@ -113,6 +132,7 @@
     align-items: center; 
 }
 .menu-title {
-    color: 000;
+    /* 색상값 # 빠짐 */
+    color: #000;
     font-size: 10px;
 }
