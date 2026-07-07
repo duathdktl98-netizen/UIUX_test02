@@ -87,7 +87,6 @@
     text-decoration: underline;
 }
 .mn03-nav {
-    border: 1px solid red;
     position: absolute;
     display: none;
     justify-content: space-between;
